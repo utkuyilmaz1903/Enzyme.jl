@@ -393,7 +393,7 @@ version = "1.0.7"
 deps = ["CEnum", "EnzymeCore", "Enzyme_jll", "GPUCompiler", "InteractiveUtils", "LLVM", "Libdl", "LinearAlgebra", "Logging", "ObjectFile", "PrecompileTools", "Preferences", "Printf", "Random", "ScopedValues", "SparseArrays"]
 path = "../../.."
 uuid = "7da242da-08ed-463a-9acd-ee780be4f1d9"
-version = "0.13.231"
+version = "0.13.232"
 
     [deps.Enzyme.extensions]
     EnzymeBFloat16sExt = "BFloat16s"
@@ -594,9 +594,9 @@ version = "1.0.19+0"
 
 [[deps.GPUCompiler]]
 deps = ["CompilerCaching", "ExprTools", "GPUToolbox", "InteractiveUtils", "JuliaIR", "LLVM", "LLVMGPU_jll", "Libdl", "Logging", "PrecompileTools", "Preferences", "REPL", "ScopedValues", "TOML", "Tracy", "UUIDs", "tree_sitter_gcn_jll", "tree_sitter_llvm_jll", "tree_sitter_ptx_jll", "tree_sitter_spirv_jll"]
-git-tree-sha1 = "2aef1d36ae485a060decd1cbd7a90aed92234f1b"
+git-tree-sha1 = "d4a32d91ca480406872afb6f26fd6054b70dd39e"
 uuid = "61eb1bfa-7361-4325-ad38-22787b887f55"
-version = "2.33.0"
+version = "2.33.1"
 
     [deps.GPUCompiler.extensions]
     CthulhuExt = "Cthulhu"
@@ -944,9 +944,9 @@ version = "4.3.1"
 
 [[deps.LLVM]]
 deps = ["CEnum", "LLVMExtra_jll", "Libdl", "PrecompileTools", "Preferences", "Printf", "ScopedValues", "Unicode"]
-git-tree-sha1 = "6e7918409f3f3a69a81982b0a77ce76f4b5f78dd"
+git-tree-sha1 = "29063576c2a0e3fb08ab8e80064020b651ef517c"
 uuid = "929cbde3-209d-540e-8aea-75f648917ca0"
-version = "10.14.0"
+version = "10.14.1"
 
     [deps.LLVM.extensions]
     BFloat16sExt = "BFloat16s"
